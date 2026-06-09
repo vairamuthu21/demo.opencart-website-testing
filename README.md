@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # E-Commerce Website Testing Using Playwright
 ### Student Project | JavaScript | demo.opencart.com
 
@@ -93,3 +94,7 @@ npm run report
 - Guest checkout is used (no account needed)
 - Tests run one by one (not parallel) to avoid cart conflicts
 - If a test fails, a screenshot is saved automatically
+
+# demo.opencart-website-testing
+Automated end-to-end testing for an e-commerce website using Playwright — covers search, cart, checkout, and payment flows.
+ 2f74f3a3578faba8f8adb2db84ad4ac8cf50d957
